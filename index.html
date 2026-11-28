@@ -1,6 +1,14 @@
 <!doctype html>
 <html lang="zh-TW">
   <head>
+<script>
+(function () {
+  const match = /^#receipt=([a-f0-9]{48})$/.exec(location.hash);
+  if (!match) return;
+  window.__websiteContactReceipt = match[1];
+  history.replaceState(null, "", location.pathname + "?contact=receipt");
+})();
+</script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#ffaa4e" />
@@ -222,7 +230,7 @@
         }
       }, { once: true });
     </script>
-    <script type="module" crossorigin src="/assets/main-contact-515cc8f0a216.js"></script>
+    <script type="module" crossorigin src="/assets/main-contact-04bc86454374.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/main-BsH5C2aP.css">
   </head>
   <body>
