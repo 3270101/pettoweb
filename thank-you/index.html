@@ -65,11 +65,13 @@
         ga.src = "https://www.googletagmanager.com/gtag/js?id=G-05XGRM8G5E";
         document.head.appendChild(ga);
 
-        const meta = document.createElement("script");
-        meta.async = true;
-        meta.src = "https://connect.facebook.net/en_US/fbevents.js";
-        document.head.appendChild(meta);
       }
+
+      // Start the Pixel on the confirmation page even if the tab becomes idle.
+      const meta = document.createElement("script");
+      meta.async = true;
+      meta.src = "https://connect.facebook.net/en_US/fbevents.js";
+      document.head.appendChild(meta);
 
       window.addEventListener("load", function () {
         if ("requestIdleCallback" in window) {
@@ -79,7 +81,7 @@
         }
       }, { once: true });
     </script>
-    <script type="module" crossorigin src="/assets/main-contact-04bc86454374.js"></script>
+    <script type="module" crossorigin src="/assets/main-contact-dc17fe485894.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/main-BsH5C2aP.css">
   </head>
   <body>
