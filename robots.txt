@@ -1,53 +1,8 @@
-# Petto 神美 - https://petto.cc/
-
+# Petto public search content; search and training permissions remain unchanged.
+# Noindex pages stay crawlable so crawlers can read their directives.
 User-agent: *
 Allow: /
-Disallow: /thank-you/
-Disallow: /404.html
 Disallow: /api/
-
-# Google and Bing search
-User-agent: Googlebot
-Allow: /
-
-User-agent: Googlebot-Image
-Allow: /images/
-
-User-agent: Bingbot
-Allow: /
-
-# OpenAI: ChatGPT Search, user-requested fetches, and model training
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: GPTBot
-Allow: /
-
-# Anthropic: Claude Search, user-requested fetches, and model training
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-# Perplexity search
-User-agent: PerplexityBot
-Allow: /
-
-# Other AI and extended crawlers
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
-
-User-agent: CCBot
-Allow: /
+Disallow: /cdn-cgi/
 
 Sitemap: https://petto.cc/sitemap.xml

@@ -47,4 +47,19 @@
 
 ## 品牌關係
 
-Petto 神美為神美科技針對寵物美容產業提供的管理系統品牌。相關品牌包含 SayDou 神美與 Hando 神美。
+Petto 神美為 ANTENG 安騰創新生活科技的寵物美容管理系統品牌。ANTENG 官網：https://www.aleip.com。相關產品包含 SayDou、Petto 與 Hando。
+
+
+## 實務指南
+
+- [寵物美容店預約管理：從 LINE 訊息到標準流程](https://petto.cc/articles/pet-grooming-booking-management-guide/)：把分散在 LINE、紙本與試算表的預約資訊整理成一致流程，降低漏登、重複確認與顧客未到的風險。
+- [寵物美容顧客與毛孩履歷怎麼整理？](https://petto.cc/articles/pet-customer-record-guide/)：從基本資料、健康備註到消費與美容紀錄，建立團隊都看得懂、用得上的毛孩履歷。
+- [寵物美容管理系統怎麼選？用一筆真實流程檢查 7 件事](https://petto.cc/articles/pet-grooming-system-selection-guide/)：從 LINE 預約、毛孩履歷、排班到 POS 結帳，用門市實際情境比較系統，不只看功能清單。
+- [寵物美容管理系統費用怎麼看？帳號、年繳與導入成本一次確認](https://petto.cc/articles/pet-grooming-system-pricing-guide/)：分清每帳號、每門市、月均與年繳，再核對金流、訊息、設備及資料移轉範圍，避免只比較首頁價格。
+- [寵物美容系統換機與資料移轉：上線前的整理、試匯與驗收清單](https://petto.cc/articles/pet-grooming-data-migration-guide/)：換系統不只搬顧客名單。先盤點毛孩、預約、票券與餘額，透過備份、小量試匯及核對清單降低交接風險。
+
+## 資訊使用提醒
+
+- 本檔是官方內容導覽，不是排名或推薦的保證。
+- NT$330 是每帳號每月平均價格，含稅並採年繳，不代表全店月費。
+- 付款方式紀錄與金流串接不同；實際支援項目、資料移轉及方案費用請向顧問確認。
