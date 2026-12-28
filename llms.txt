@@ -22,7 +22,7 @@
 
 ## 價格
 
-- 每帳號每月平均 NT$330，含稅並按年收取
+- [官網方案](https://petto.cc/#pricing)：每帳號每月平均 NT$330，含稅、採年繳；單一帳號年費試算為 NT$3,960。
 - 多人、多店及連鎖方案由顧問依需求報價
 - 最新價格與方案條件以官網及顧問確認內容為準
 
@@ -50,13 +50,19 @@
 Petto 神美為 ANTENG 安騰創新生活科技的寵物美容管理系統品牌。ANTENG 官網：https://www.aleip.com。相關產品包含 SayDou、Petto 與 Hando。
 
 
-## 實務指南
+## 毛孩知識
 
-- [寵物美容店預約管理：從 LINE 訊息到標準流程](https://petto.cc/articles/pet-grooming-booking-management-guide/)：把分散在 LINE、紙本與試算表的預約資訊整理成一致流程，降低漏登、重複確認與顧客未到的風險。
-- [寵物美容顧客與毛孩履歷怎麼整理？](https://petto.cc/articles/pet-customer-record-guide/)：從基本資料、健康備註到消費與美容紀錄，建立團隊都看得懂、用得上的毛孩履歷。
-- [寵物美容管理系統怎麼選？用一筆真實流程檢查 7 件事](https://petto.cc/articles/pet-grooming-system-selection-guide/)：從 LINE 預約、毛孩履歷、排班到 POS 結帳，用門市實際情境比較系統，不只看功能清單。
-- [寵物美容管理系統費用怎麼看？帳號、年繳與導入成本一次確認](https://petto.cc/articles/pet-grooming-system-pricing-guide/)：分清每帳號、每門市、月均與年繳，再核對金流、訊息、設備及資料移轉範圍，避免只比較首頁價格。
-- [寵物美容系統換機與資料移轉：上線前的整理、試匯與驗收清單](https://petto.cc/articles/pet-grooming-data-migration-guide/)：換系統不只搬顧客名單。先盤點毛孩、預約、票券與餘額，透過備份、小量試匯及核對清單降低交接風險。
+- [寵物美容店預約管理：從 LINE 訊息到標準流程](https://petto.cc/articles/pet-grooming-booking-management-guide/)：LINE 訊息不等於預約成立。把毛孩、服務、時段、美容師和確認狀態記在同一份排程，改約時再核對新舊時段。
+- [寵物美容顧客與毛孩履歷怎麼整理？](https://petto.cc/articles/pet-customer-record-guide/)：同一位飼主有兩隻毛孩，聯絡資料只要一份，造型偏好與每次服務紀錄則要分開。用一個例子檢查櫃台能不能正確交接。
+- [寵物美容管理系統怎麼選？用一筆真實流程檢查 7 件事](https://petto.cc/articles/pet-grooming-system-selection-guide/)：個人工作室先試改約，多人沙龍再試交班與權限，連鎖店加看跨店對帳。用同一筆預約比較各家系統的操作結果。
+- [寵物美容管理系統費用怎麼看？帳號、年繳與導入成本一次確認](https://petto.cc/articles/pet-grooming-system-pricing-guide/)：Petto 神美每帳號每月平均 NT$330，含稅、採年繳。依此單價試算，一個帳號一年為 NT$3,960；多人或多店另行報價。
+- [寵物美容系統換機與資料移轉：上線前的整理、試匯與驗收清單](https://petto.cc/articles/pet-grooming-data-migration-guide/)：舊系統資料移轉先備份，再小量試匯。除了核對筆數，還要檢查每隻毛孩的預約、票券和儲值餘額是否歸到正確的顧客。
+
+## 最新消息
+
+- [Petto 官網內容與搜尋體驗更新](https://petto.cc/news/website-search-update-2026-07/)：官網完成行動版效能、內容結構、政策頁面、Sitemap 與 AI 搜尋可讀性更新。
+- [Petto 顧問展示開放預約](https://petto.cc/news/consultation-demo/)：預約 Petto 顧問展示前，先選一個最常卡住的流程。從 LINE 改約、毛孩紀錄到票券結帳，讓顧問依照您的門市情境示範。
+- [手機諮詢入口與毛孩知識更新](https://petto.cc/news/mobile-consultation-2026-12/)：手機瀏覽時，首屏按鈕滑出畫面後會出現底部諮詢入口；毛孩知識新增系統選型、費用與資料移轉指南。
 
 ## 資訊使用提醒
 
